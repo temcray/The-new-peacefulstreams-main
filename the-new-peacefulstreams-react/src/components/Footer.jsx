@@ -1,14 +1,15 @@
 function Footer() {
-    reture (
+    return (
+        <footer className="footer">
+            <div className="footer-content">
+                <h2>Peaceful Streams</h2>
 
-        <footer>
-            <p>
-                &copy; 2025 Peaceful Streams. All rights reserved.
-            </p>
+                <p>
+                    A peaceful place where people and families can grow in their faith.
+                </p>
 
-            <p>
-               Growing in faith together.
-            </p>
+                <p>© 2024 Peaceful Streams. All rights reserved.</p>
+            </div>
         </footer>
     );
 }

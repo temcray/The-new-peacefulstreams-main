@@ -1,7 +1,7 @@
-function Button({children}) {
+function Button({ children }){
     return (
-        <button className="primary-button">
-            {children}
+        <button>
+
         </button>
     );
 }
