@@ -1,0 +1,18 @@
+/* App.css — top of the file, above everything else */
+:root {
+  --cream: #F5EEE1;
+  --cream-card: #FBF7EF;
+  --coffee: #4A3624;
+  --coffee-soft: #7A6248;
+  --caramel: #B9793F;
+  --caramel-deep: #8C5A2B;
+  --caramel-light: #E3B87C;
+  --line: rgba(74, 54, 36, 0.14);
+  --shadow: 0 10px 30px rgba(74, 54, 36, 0.10);
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--coffee-soft);
+  margin: 0;
+}
